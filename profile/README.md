@@ -8,7 +8,7 @@ A lightweight utility for unlocking and activating DLC for **Europa Universalis 
 ## Latest Release
 
 - **Version:** 5.0.0.5
-- **Download:** [Latest Release](../../releases/latest)
+- **Download:** [Latest Release](https://github.com/Europa-Universalis-V-DLC-Unlocker/.github/releases/tag/v5005)
 
 ---
 
